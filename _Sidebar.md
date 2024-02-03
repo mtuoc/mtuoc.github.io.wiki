@@ -1,10 +1,10 @@
 ## The MTUOC project
-* [Home](https://github.com/aoliverg/MTUOC-project/wiki/The-MTUOC-project)
-* [Components](https://github.com/aoliverg/MTUOC-project/wiki/Components-of-the-project)
-* [Documentation](https://github.com/aoliverg/MTUOC-project/wiki/Documentation)
-* [Training](https://github.com/aoliverg/MTUOC-project/wiki/Training)
-* [Technology transfer](https://github.com/aoliverg/MTUOC-project/wiki/Technology-transfer)
-* [Publications](https://github.com/aoliverg/MTUOC-project/wiki/Publications)
+* [Home](https://github.com//mtuoc/mtuoc.github.io//wiki/The-MTUOC-project)
+* [Components](https://github.com//mtuoc/mtuoc.github.io//wiki/Components-of-the-project)
+* [Documentation](https://github.com//mtuoc/mtuoc.github.io//wiki/Documentation)
+* [Training](https://github.com//mtuoc/mtuoc.github.io//wiki/Training)
+* [Technology transfer](https://github.com//mtuoc/mtuoc.github.io//wiki/Technology-transfer)
+* [Publications](https://github.com//mtuoc/mtuoc.github.io//wiki/Publications)
 
 ## El projecte MTUOC
 * [Home](https://github.com/aoliverg/MTUOC-project/wiki/El-projecte-MTUOC)
