@@ -2,6 +2,8 @@
 
 En este tutorial vamos a aprender a poner en marcha los motores de [OpusMT](https://github.com/Helsinki-NLP/Opus-MT), que también están disponibles en [HuggingFace](https://huggingface.co/Helsinki-NLP). Los modelos de OpusMT se descargarán automáticamente cuando pongamos en marcha el servidor MTUOC la primera vez después de configurarlo. Hay que tener en cuenta que los motores OpusMT pueden ser bilingües o multilingües. En este segundo caso, cuando pongamos en marcha el servidor MTUOC seleccionaremos el par de lenguas con el que queremos trabajar y el motor MTUOC resultante pasará a ser bilingüe.
 
+En los ejemplos ponemos el servidor MTUOC en marcha con el protocolo MTUOC, pero quizás querráis ponerlo en marcha con otro protocolo de los disponibles: MTUOC, Moses, ModernMT, OpenNMT, NMTWizard. Editad el apartado MTUOCserver - type.
+
 # Obtención del servidor MTUOC
 
 Obtén una versión reciente del servidor MTUOC de [https://github.com/mtuoc/MTUOC-server/](https://github.com/mtuoc/MTUOC-server/)
