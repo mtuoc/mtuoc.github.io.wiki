@@ -10,7 +10,9 @@ Obtén una versión reciente del servidor MTUOC de [https://github.com/mtuoc/MTU
 
 # Puesta en marcha de un motor bilingüe
 
-Para poner en marcha un motor bilingüe símplemente tendremos que editar el archivo config-server.yaml. Escoge un modelo OpusMT bilingüe de entre los disponibles en HuggingFace. En el ejemplo utilizaremos 
+Para poner en marcha un motor bilingüe símplemente tendremos que editar el archivo config-server.yaml. Escoge un modelo OpusMT bilingüe de entre los disponibles en HuggingFace. En el ejemplo utilizaremos un modelo inglés - español: opus-mt-en-es.
+
+Tendremos que editar algunas partes del config-server.yaml:
 
 ```
 MTEngine:
@@ -20,4 +22,25 @@ MTEngine:
   TLcode: es
   multilingual: False
   #False or <2tgtlang> or any multilingual code used by the system.
+...
+Transformers:
+#use the same configuration for OpusMT
+  model_path: Helsinki-NLP/opus-mt-en-es
+  beam_size: 5
+  num_hypotheses: 5
 ```
+En el apartado MTEngine:
+* En MTengine: podemos poner tanto Transformers como OpusMT
+* En multilingual: False
+
+En el apartado Transformer:
+* En model_path pondremos el modelo, tal y como en el ejemplo. El servidor, la primera vez que lo ejecutemos, descargará automáticamente el modelo.
+* El resto de parámetros son más avanzados y por ahora los puedes dejar como en el ejemplo.
+
+Una vez realizadas las configuraciones podremos poner en marcha el servidor haciendo:
+
+```python3 MTUOC-server.py```
+
+(NOTA: Si ejecutas la versión Python, se supone que tienes instalados los prerequisitos necesarios de Python para ejecutar el servidor. Si no es así, tendrás que instalarlos. Puede ser buena idea crear un entorno virtual de Python.)
+
+
