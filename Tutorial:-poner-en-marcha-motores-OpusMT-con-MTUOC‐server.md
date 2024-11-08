@@ -43,4 +43,31 @@ Una vez realizadas las configuraciones podremos poner en marcha el servidor haci
 
 (NOTA: Si ejecutas la versión Python, se supone que tienes instalados los prerequisitos necesarios de Python para ejecutar el servidor. Si no es así, tendrás que instalarlos. Puede ser buena idea crear un entorno virtual de Python.)
 
+# Puesta en marcha de un motor multilingüe
+
+Para poner en marcha un motor multilingüe se tiene que configurar el config-server.yaml de la siguiente manera. En el ejemplo pondremos en marcha un motor multilingüe inglés > español, catalán, occitano. Pondremos en marcha el motor para traducir al occitano: opus-mt-tc-big-en-cat_oci_spa
+
+```
+MTEngine:
+  MTengine: OpusMT
+  #one of Marian, OpenNMT, Moses, GoogleTranslate, DeepL, Lucy, OpusMT, NLLB, Softcatalà, Apertium, Transformers, Aina
+  SLcode: en
+  TLcode: oc
+  multilingual: ">>oci<<"
+  #False or <2tgtlang> or any multilingual code used by the system.
+...
+Transformers:
+#use the same configuration for OpusMT
+  model_path: Helsinki-NLP/opus-mt-tc-big-en-cat_oci_spa
+  beam_size: 5
+  num_hypotheses: 5
+```
+En el apartado MTEngine:
+* En MTengine: podemos poner tanto Transformers como OpusMT
+* En multilingual: ponemos el código que indica la lengua de llegada, en el ejemplo: ">>oci<<"
+
+En el apartado Transformer:
+* En model_path pondremos el modelo, tal y como en el ejemplo. El servidor, la primera vez que lo ejecutemos, descargará automáticamente el modelo.
+* El resto de parámetros son más avanzados y por ahora los puedes dejar como en el ejemplo.
+
 
