@@ -45,4 +45,40 @@ TO DO
 
 ## Posada en marxa a partir del codi Python
 
-Els programes estan escrits en Python versió 3 i es pot
+Els programes estan escrits en Python versió 3 i es pot executar si disposem de l'intèrpret de Python. Abans d'executar el motor caldrà instal·lar els prerequisits, que estan indicats a l'arxiu requirements_Aina.txt, fent:
+
+```pip3 install -r requirements_Aina.txt```
+
+(la instrucció pot variar depenent de la vostra instal·lació de Python, sistema operatiu i si feu servir o no entorn virtual.)
+
+Un cop instal·lats els prerequisits es pot posar en marxa el motor escrivint:
+
+```python3 MTUOC-server.py```
+
+# Configuració del motor i protocols disponibles
+
+Per configurar el motor cal editar amb qualsevol editor de textos l'arxiu config-server.py. 
+
+El port que fa servir el motor es pot configurar canviant-lo en el camp *port* i el protocol en el camp *type*:
+
+```
+MTUOCServer:
+  port: 8000
+  type: MTUOC
+```
+
+Els protocols disponibles són: MTUOC, Moses, ModernMT, OpenNMT, NMTWizard
+
+## Protocol MTUOC
+
+És el protocol propi del projecte MTUOC. Fent servir aquest protocol es pot traduir fent servir els següents programes:
+
+* MTUOC-Translator i MTUOC-Translator-lite: [https://github.com/aoliverg/MTUOC-translator](https://github.com/aoliverg/MTUOC-translator)
+* OmegaT a través del següent plugin: [https://github.com/mtuoc/MTUOC-OmegaT-plugin](https://github.com/mtuoc/MTUOC-OmegaT-plugin)
+* Trados Studio a través del següent plugin: [https://github.com/aoliverg/MTUOC-Trados-plugin](https://github.com/aoliverg/MTUOC-Trados-plugin)
+
+## Protocol ModernMT
+
+Amb aquest protocol podem traduir amb tikal i Rainbow de Okapi Tools: [https://okapiframework.org/](https://okapiframework.org/)
+
+
