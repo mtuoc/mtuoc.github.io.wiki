@@ -8,3 +8,11 @@ MTUOC-Translator-lite es una versión simplificada de MTUOC-Translator que nos p
 
 # Obtención de MTUOC-Translator-lite
 
+MTUOC-Translator-lite.py se puede obtener del siguiente repositorio: [https://github.com/mtuoc/MTUOC-Translator](https://github.com/mtuoc/MTUOC-Translator). El programa está escrito en Python v. 3 y antes de utilizarlo es necesario instalar los prerequisitos. En el repositorio se encuentra el archivo requirements.txt que indica los requisitos necesarios. Para instalarlo se puede escribir (la instrucción puede variar ligeramente según tu instalación de Python y dependiendo de si utilizas entornos virtuales o no):
+
+```pip3 install -r requirements.txt```
+
+# Uso de MTUOC-Translator-lite
+
+ 
+
