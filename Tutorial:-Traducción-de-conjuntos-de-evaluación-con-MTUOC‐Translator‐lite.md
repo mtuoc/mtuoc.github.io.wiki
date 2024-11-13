@@ -14,5 +14,8 @@ MTUOC-Translator-lite.py se puede obtener del siguiente repositorio: [https://gi
 
 # Uso de MTUOC-Translator-lite
 
- 
+ Imaginemos que queremos evaluar un sistema catalán - inglés y que este sistema está en un servidor MTUOC que funciona con el protocolo MTUOC en la IP 192.168.1.51 y puerto 8000. Queremos traducir el conjunto devtest.cat_Latn al inglés y llamar el conjunto traducido automáticamente devtest.cat_Latn.TA.eng. Podemos escribir la siguiente instrucción:
+
+
+```python3 MTUOC-Translator-lite.py --ip 192.168.1.51 --port 8000 --type MTUOC -i  devtest.cat_Latn -o devtest.cat_Latn.TA.eng```
 
