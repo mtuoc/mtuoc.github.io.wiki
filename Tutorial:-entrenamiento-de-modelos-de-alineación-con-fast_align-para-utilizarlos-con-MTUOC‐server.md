@@ -16,6 +16,7 @@ Los sistemas basados en reglas, los estadísticos y algunas tipologías de neuro
 Y en español:
 
 ```Esta es una prueba sencilla .```
+```1 2 3 4 5 6```
 
 Y la alineación:
 
