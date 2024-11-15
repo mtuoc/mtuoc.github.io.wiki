@@ -11,11 +11,13 @@ La traducción al español tendrá que ser algo del estilo:
 Los sistemas basados en reglas, los estadísticos y algunas tipologías de neuronales (como s2s), pueden devolver, además de la traducción una alineación entre los _tokens_ de la oración original y traducida sin etiquetas. En nuestras oraciones los tokens serían:
 
 ```This is a simple test .```
+
 ```1 2 3 4 5 6```
 
 Y en español:
 
 ```Esta es una prueba sencilla .```
+
 ```1 2 3 4 5 6```
 
 Y la alineación:
