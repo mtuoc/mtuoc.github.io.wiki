@@ -46,17 +46,17 @@ Los dos corpus a alinear (el correspondiente a la lengua 1 y el correspondiente 
 pero donde los segmentos estén tokenizados previamente. Conviene tokenizar el corpus con el mismo tokenizador que se utilizará en el MTUOC-server. En este ejemplo utilizamos los tokenizadores propios del proyecto MTUOC:
 
 ```cat corpus.en | python3 MTUOC_tokenizer_eng.py > corpus.tok.en```
+```cat corpus.en | python3 MTUOC_tokenizer_eng.py > corpus.tok.en```
 
+Ahora podemos crear el archivo de dos maneras diferentes:
 
-Esto lo podemos hacer de dos maneras.
+* Directamente en el Terminal de Linux:
 
-Directamente en el Terminal de Linux:
-
-```paste train.sp.en train.sp.es | sed 's/\t/ ||| /' > train.toalign```
+```paste corpus.tok.en corpus.tok.es | sed 's/\t/ ||| /' > train.toalign```
 
 O bien mediante el script de Python mergefiles.py que se distribuye en los archivos de esta semana:
 
-```python3 mergefiles.py train.sp.en train.sp.es > train.toalign
+```python3 mergefiles.py corpus.tok.en corpus.tok.es > train.toalign```
 
 
 
