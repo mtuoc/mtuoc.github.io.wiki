@@ -61,5 +61,11 @@ O bien mediante el script de Python mergefiles.py que se distribuye en los archi
 
 ```python3 mergefiles.py corpus.tok.en corpus.tok.es > train.toalign```
 
+Ahora podemos alinear los corpus y obtener los parámetros de entrenamiento escribiendo:
+./fast_align -i train.toalign -d -v -o -p align-en-es_params >train.sp.en.es.align 2> align-en-es_err
+
+Y si queremos también la alineación inversa:
+
+./fast_align -i train.toalign -r -d -v -o -p align-es-en_params >train.sp.es.en.align 2> align-es-en_err
 
 
