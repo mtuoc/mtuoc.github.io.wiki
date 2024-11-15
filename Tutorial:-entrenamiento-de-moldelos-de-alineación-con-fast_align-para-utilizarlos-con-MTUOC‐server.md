@@ -29,5 +29,11 @@ Pero es posible que ya dispongamos de un modelo entrenado sin _guided alignment_
 
 En este tutorial aprenderemos a entrenar un modelo de alineación a partir de un corpus paralelo.
 
+# Obtención de fast_align
+
+Fast_align se puede obtener y compilar de [https://github.com/clab/fast_align](https://github.com/clab/fast_align)
+
+Puedes obtener fast_align compilado para diversos sistemas operativos y los scripts que utilizaremos en este tutorial de [https://github.com/mtuoc/MTUOC_fast_align](https://github.com/mtuoc/MTUOC_fast_align)
+
 
 
