@@ -35,5 +35,28 @@ Fast_align se puede obtener y compilar de [https://github.com/clab/fast_align](h
 
 Puedes obtener fast_align compilado para diversos sistemas operativos y los scripts que utilizaremos en este tutorial de [https://github.com/mtuoc/MTUOC_fast_align](https://github.com/mtuoc/MTUOC_fast_align)
 
+# Creación del modelo de alineación
+
+Partiremos de un corpus paralelo en formato Moses del par de lenguas de interés y de la temática del modelo de traducción que queremos utilizar. Si es un modelo entrenado por nosotros, podremos utilizar el mismo corpus de entrenamiento. No es necesario entrenar el modelo de alineación con corpus de gran tamaño, pueden ser suficiente unos 5 millones de segmentos, e incluso menos. Si el corpus es mucho más grande, el proceso de entrenamiento será lento y el modelo creado demasiado pesado.
+
+Los dos corpus a alinear (el correspondiente a la lengua 1 y el correspondiente a la lengua 2) se tiene que convertir en un único archivo en un formato:
+
+```segmento_L1 ||| segmento_L2```
+
+pero donde los segmentos estén tokenizados previamente. Conviene tokenizar el corpus con el mismo tokenizador que se utilizará en el MTUOC-server. En este ejemplo utilizamos los tokenizadores propios del proyecto MTUOC:
+
+```cat corpus.en | python3 MTUOC_tokenizer_eng.py > corpus.tok.en```
+
+
+Esto lo podemos hacer de dos maneras.
+
+Directamente en el Terminal de Linux:
+
+```paste train.sp.en train.sp.es | sed 's/\t/ ||| /' > train.toalign```
+
+O bien mediante el script de Python mergefiles.py que se distribuye en los archivos de esta semana:
+
+```python3 mergefiles.py train.sp.en train.sp.es > train.toalign
+
 
 
