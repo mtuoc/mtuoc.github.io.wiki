@@ -4,6 +4,12 @@ En este tutorial vamos a aprender a poner en marcha los motores de [OpusMT](http
 
 En los ejemplos ponemos el servidor MTUOC en marcha con el protocolo MTUOC, pero quizás querráis ponerlo en marcha con otro protocolo de los disponibles: MTUOC, Moses, ModernMT, OpenNMT, NMTWizard. Editad el apartado MTUOCserver - type.
 
+# Lectura recomendada
+
+[Tiedemann, J., Aulamo, M., Bakshandaeva, D., Boggia, M., Grönroos, S. A., Nieminen, T., ... & Virpioja, S. (2024). Democratizing neural machine translation with OPUS-MT. Language Resources and Evaluation, 58(2), 713-755.](https://link.springer.com/article/10.1007/s10579-023-09704-w)
+
+
+
 # Obtención del servidor MTUOC
 
 Obtén una versión reciente del servidor MTUOC de [https://github.com/mtuoc/MTUOC-server/](https://github.com/mtuoc/MTUOC-server/)
