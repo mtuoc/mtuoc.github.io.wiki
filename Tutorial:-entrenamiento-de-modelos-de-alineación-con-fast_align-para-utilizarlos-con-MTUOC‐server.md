@@ -24,7 +24,7 @@ Y la alineación:
 
 ```1-1 2-2 3-3 4-5 5-4 6-6```
 
-Con esta información de alineación un algorimo puede deducir que las etiquetas <b> y </b> están entre el _token 4 del original, pero que tendrán que estar entre el 5 de la traducción.
+Con esta información de alineación un algorimo puede deducir que las etiquetas \<b\> y \</b\> están entre el _token_ 4 del original, pero que tendrán que estar entre el 5 de la traducción.
 
 Los sistemas neuronales basados en la tipología Transformers no son capaces de devolver una alineación correcta junto con la traducción. Una solución a esto es entrenar el sistema con _guided aligment_, es decir, dedicar una de las capas de la red neuronal a entrenar un sistema que sea capaz de devolver las alineaciones.
 
@@ -62,10 +62,11 @@ O bien mediante el script de Python mergefiles.py que se distribuye en los archi
 ```python3 mergefiles.py corpus.tok.en corpus.tok.es > train.toalign```
 
 Ahora podemos alinear los corpus y obtener los parámetros de entrenamiento escribiendo:
-./fast_align -i train.toalign -d -v -o -p align-en-es_params >train.sp.en.es.align 2> align-en-es_err
+
+```./fast_align -i train.toalign -d -v -o -p align-en-es_params >train.sp.en.es.align 2> align-en-es_err```
 
 Y si queremos también la alineación inversa:
 
-./fast_align -i train.toalign -r -d -v -o -p align-es-en_params >train.sp.es.en.align 2> align-es-en_err
+```./fast_align -i train.toalign -r -d -v -o -p align-es-en_params >train.sp.es.en.align 2> align-es-en_err```
 
 
