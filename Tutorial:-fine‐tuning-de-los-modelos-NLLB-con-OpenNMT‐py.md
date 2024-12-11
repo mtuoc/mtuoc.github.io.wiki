@@ -14,9 +14,10 @@ Marta R. Costa-jussà, James Cross, Onur Çelebi, Maha Elbayad, Kenneth Heafield
 
 Además de disponer OpenNMT instalado necesitas los modelos NLLB convertidos a formato OpenNMT. Estos modelos se pueden descargar desde la web de [OpenNMT](https://forum.opennmt.net/t/nllb-200-with-ctranslate2/5090):
 
-* [NLLB 600M 610](https://pretrained-nmt-models.s3.us-west-004.backblazeb2.com/CTranslate2/nllb/nllb-200_600M_int8_ct2.zip) - CTranslate2 int8
-* [NLLB 1.3B 164](https://pretrained-nmt-models.s3.us-west-004.backblazeb2.com/CTranslate2/nllb/nllb-200_1.2B_int8_ct2.zip) - CTranslate2 int8
-* [NLLB 3.3B 287](https://pretrained-nmt-models.s3.us-west-004.backblazeb2.com/CTranslate2/nllb/nllb-200_3.3B_int8_ct2.zip) - CTranslate2 int8
+* NLLB 200 3.3B - Transformer ([download](https://s3.amazonaws.com/opennmt-models/nllb-200/nllb-200-3.3B-onmt.pt))
+* NLLB 200 1.3B - Transformer ([download](https://s3.amazonaws.com/opennmt-models/nllb-200/nllb-200-1.3B-onmt.pt))
+* NLLB 200 1.3B distilled - Transformer ([download](https://s3.amazonaws.com/opennmt-models/nllb-200/nllb-200-1.3Bdst-onmt.pt))
+* NLLB 200 600M - Transformer ([download](https://s3.amazonaws.com/opennmt-models/nllb-200/nllb-200-600M-onmt.pt))
 
 Fíjate que el modelo NLLB se distribuye en tres tamaños diferentes. El fine-tuning será muy similar para los tres tamaños, pero se tendrán que ajustar algunos parámetros, como indicaremos más adelante.
 
