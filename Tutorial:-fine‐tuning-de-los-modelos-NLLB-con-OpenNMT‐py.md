@@ -37,7 +37,7 @@ Aunque el proceso de finetuning es el mismo para los tres tamaños de corpus, al
 
 ## Finetuning de nllb-200_600M
 
-Para realizar el finetuning necesitaremos el archivo de configuración [config-fintuning-NLLB-600M.yaml](https://raw.githubusercontent.com/mtuoc/mtuoc.github.io/refs/heads/main/tutorials/NLLB/config-fintuning-NLLB-600M.yaml). A continuación mostramos las partes del archivo que tendremos que ajustar para nuestro caso:
+Para realizar el finetuning necesitaremos el archivo de configuración [config-finetuning-NLLB-600M.yaml](https://raw.githubusercontent.com/mtuoc/mtuoc.github.io/refs/heads/main/tutorials/NLLB/config-finetuning-NLLB-600M.yaml). A continuación mostramos las partes del archivo que tendremos que ajustar para nuestro caso:
 
 ```
 share_vocab: true
