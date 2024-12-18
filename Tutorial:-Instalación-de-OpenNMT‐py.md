@@ -25,7 +25,7 @@ Ahora recomendamos instalarlo a partir de las fuentes siguiendo los siguientes p
 git clone https://github.com/OpenNMT/OpenNMT-py.git
 cd OpenNMT-py
 python3 -m pip install -e .
-pythone -m pip install -r requirements.opt.txt
+python3 -m pip install -r requirements.opt.txt
 ```
 
 Si se produce algún error debido a versiones incorrectas de numpy puedes escribir:
